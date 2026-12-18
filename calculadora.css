@@ -1,0 +1,111 @@
+@font-face {
+    font-family: 'Digital7';
+    src: url('./fonts/digital_7/digital-7.ttf') format('truetype');
+}
+
+body {
+    /* Centraliza o conteúdo da página */
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;    /* Centraliza verticalmente */
+    height: 100vh;          
+    margin: 0;
+    font-family: montserrat, sans-serif;
+    background-color: #EFE6DE;
+    cursor: pointer;
+    user-select: none;
+}
+
+#Calculadora {
+    width: 21rem;
+    background-color: #702B3E;
+    padding: 1rem;
+    border-radius: 50px;
+    border: 5px solid #702B3E;
+    box-shadow: 0 0 5px #441a26;
+    box-shadow: inset 0 0 10px #b65470;
+}
+
+#inpVisor {
+    width: 100%;
+    height: 5rem;
+    box-sizing: border-box;
+    border-radius: 100px;
+    border: 5px solid #662739;
+    box-shadow: inset 0 0 10px #b65470;
+    margin-bottom: 2.5rem;
+    background-color: #efe6de;
+    text-align: right;
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: Digital7;
+    letter-spacing: 0.2rem;
+    color: #702B3E;
+    padding-right: 1.8rem;
+    padding-top: 0.8rem;
+}
+
+#botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    border: 5px solid #662739;
+    box-shadow: inset 0 0 10px #b65470;
+    box-shadow: 0 0 4px #bd677fa9;
+    padding: 1rem;
+    border-radius: 40px;
+}
+
+#divNumero, #divOperadores {
+    display: contents;
+}
+
+.btn-numero, .btn-operador, .btn {
+    font-size: 1.3rem;
+    border-radius: 7px;
+    border: none;
+    height: 3.2rem;
+    background-color: #753042;
+    box-shadow: 0 0 9px #491c29b7;
+    color: #efe6deb9;
+    font-weight: bold;
+    transition: all 0.1s ease;
+}
+
+/* Quando passar o mouse */
+.btn-numero:hover, .btn-operador:hover, .btn:hover {
+    filter: brightness(1.1);
+}
+
+/* Quando clicar */
+.btn-numero:active, .btn-operador:active, .btn:hover {
+    transform: translateY(2px);
+    box-shadow: 0 0 0 #36141e;
+}
+
+.btn-numero, .btn-operador {
+    width: 5.5rem;
+}
+
+#clcSoma, #clcSubtracao, #clcDivisao {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+#clcPotencia {
+    padding-top: 0.7rem;
+}
+
+.container-botoes {
+    display: flex;
+    width: 100%;
+    gap: 5px;
+}
+
+.btn {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    width: 8.5rem;
+}

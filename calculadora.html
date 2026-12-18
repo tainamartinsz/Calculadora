@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculadora.css">
+    <title>Calculadora</title>
+</head>
+<body>
+
+    <div id="Calculadora">
+
+        <div id="visor">
+            <input type="text" placeholder="0" id="inpVisor">
+        </div>
+
+        <div id="botoes">
+
+        <div id="divNumero">
+            <button class="btn-numero" id="clc1">1</button>
+            <button class="btn-numero" id="clc2">2</button>
+            <button class="btn-numero" id="clc3">3</button>
+            <button class="btn-numero" id="clc4">4</button>
+            <button class="btn-numero" id="clc5">5</button>
+            <button class="btn-numero" id="clc6">6</button>
+            <button class="btn-numero" id="clc7">7</button>
+            <button class="btn-numero" id="clc8">8</button>
+            <button class="btn-numero" id="clc9">9</button>
+            <button class="btn-numero" id="clc0">0</button>
+        </div>
+
+        <div id="divOperadores">
+            <button class="btn-operador" id="clcSoma">+</button>
+            <button class="btn-operador" id="clcSubtracao">-</button>
+            <button class="btn-operador" id="clcMultiplicacao">X</button>
+            <button class="btn-operador" id="clcDivisao">÷</button>
+            <button class="btn-operador" id="clcPotencia">^</button>
+        </div>
+
+        <div id="divBotoes">
+            <button onclick="calcular()" id="btnCalcular" class="btn">Calcular</button>
+            <button onclick="limparNumero()" id="btnLimpar" class="btn">Limpar</button>
+        </div>
+
+        </div>
+
+        <script src="calculadora.js"></script>
+
+    </div>
+</body>
+</html>
